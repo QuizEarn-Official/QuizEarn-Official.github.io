@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amranksa056.github.io/sitemap.xml
+Sitemap: https://quizearn-official.github.io/sitemap.xml
