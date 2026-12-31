@@ -133,7 +133,6 @@
     .hero-social:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
 
     .hero {
-      min-height: 660px;
       display: flex;
       align-items: center;
       overflow: hidden;
@@ -152,7 +151,7 @@
       border: 55px solid rgba(29, 169, 107, .08);
       border-radius: 50%;
     }
-    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 70px; padding-block: 72px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 38px; padding-block: 48px; }
     .hero-art {
       overflow: hidden;
       margin: 0;
@@ -335,7 +334,7 @@
     }
 
     @media (max-width: 900px) {
-      .hero-grid { grid-template-columns: 1fr; gap: 42px; }
+      .hero-grid { gap: 32px; }
       .hero-copy { text-align: center; }
       .hero-copy .eyebrow::before { display: none; }
       .hero-copy > p { margin-inline: auto; }
@@ -351,8 +350,7 @@
       .container { width: min(100% - 28px, 1120px); }
       .nav { height: 68px; }
       .navlinks { top: 68px; }
-      .hero { min-height: auto; }
-      .hero-grid { padding-block: 52px 64px; }
+      .hero-grid { padding-block: 36px 48px; }
       h1 { font-size: clamp(2.85rem, 15vw, 4.2rem); }
       .actions { flex-direction: column; }
       .actions .button { width: 100%; }
@@ -473,10 +471,10 @@
         <div class="heading center reveal">
           <div class="eyebrow">Inside the app</div>
           <h2>Take a closer look.</h2>
-          <p>Real QuizEarn screens for quizzes, career preparation, rewards, and more.</p>
+          <p>Explore the QuizEarn banner and app screens for quizzes, career preparation, rewards, and more.</p>
         </div>
         <div class="screen-grid">
-          <figure class="screen-card reveal"><img src="assets/home-screen.jpg" alt="QuizEarn home screen with a Victory Day event and quiz categories" loading="lazy"><figcaption>Home &amp; live events</figcaption><p class="screen-description">The home screen highlights a themed challenge and gives quick access to general knowledge, science, geography, sports, and recent activity.</p></figure>
+          <figure class="screen-card reveal"><img src="assets/play-app-banner.jpg" alt="QuizEarn banner with its logo, trophy, and coins" loading="lazy"><figcaption>QuizEarn app banner</figcaption><p class="screen-description">The QuizEarn banner features the app logo, a trophy, and coins.</p></figure>
           <figure class="screen-card reveal"><img src="assets/quiz-modes-screen.jpg" alt="Bullet Quiz and Math Logic challenge screens" loading="lazy"><figcaption>Bullet &amp; Math quizzes</figcaption><p class="screen-description">Choose between fast trivia and Math Logic. The sample screens show 50 questions, short countdowns, coin values per question, and a one-strike rule.</p></figure>
           <figure class="screen-card reveal"><img src="assets/career-screen.jpg" alt="Career section with BCS, job preparation, academic admission, and mock viva" loading="lazy"><figcaption>Career preparation</figcaption><p class="screen-description">The Career area brings together BCS Special, job preparation, academic admission, community chat, and a mock viva practice option.</p></figure>
           <figure class="screen-card reveal"><img src="assets/bcs-prep-screen.jpg" alt="BCS preparation screen with a question bank, model test, and subjects" loading="lazy"><figcaption>BCS Special</figcaption><p class="screen-description">Open the previous-years question bank, take a timed full-length model test, or choose a subject for BCS preliminary preparation.</p></figure>
