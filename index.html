@@ -161,7 +161,8 @@
       background: var(--ink);
       box-shadow: 0 30px 70px rgba(7, 26, 23, .2);
     }
-    .hero-art img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .hero-art img,
+    .hero-art iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; object-fit: cover; }
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -427,7 +428,9 @@
           <div class="hero-proof"><span class="proof-dots" aria-hidden="true"><i>BN</i><i>EN</i><i>Q</i></span><span>Available in Bengali &amp; English</span></div>
         </div>
 
-        <figure class="hero-art reveal"><img src="assets/play-app-banner.jpg" alt="QuizEarn banner with the app logo, trophy, and coins"></figure>
+        <figure class="hero-art reveal">
+          <iframe src="https://www.youtube-nocookie.com/embed/TjAK82oVKDM?rel=0" title="QuizEarn introduction video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </figure>
       </div>
     </section>
 
