@@ -133,6 +133,7 @@
     .hero-social:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
 
     .hero {
+      min-height: 660px;
       display: flex;
       align-items: center;
       overflow: hidden;
@@ -151,7 +152,7 @@
       border: 55px solid rgba(29, 169, 107, .08);
       border-radius: 50%;
     }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 38px; padding-block: 48px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 50px; padding-block: 72px; }
     .hero-art {
       overflow: hidden;
       margin: 0;
@@ -289,7 +290,7 @@
 
     .story { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 60px; }
     .story-image { overflow: hidden; border-radius: 24px; box-shadow: var(--shadow); }
-    .story-image img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    .story-image img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
     .story-copy h2 { margin: 12px 0 18px; font-size: clamp(2.2rem, 5vw, 3.4rem); letter-spacing: -.055em; }
     .story-copy p { color: var(--muted); }
     .check-list { display: grid; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
@@ -334,7 +335,7 @@
     }
 
     @media (max-width: 900px) {
-      .hero-grid { gap: 32px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
       .hero-copy { text-align: center; }
       .hero-copy .eyebrow::before { display: none; }
       .hero-copy > p { margin-inline: auto; }
@@ -534,7 +535,7 @@
 
     <section id="about">
       <div class="container story">
-        <div class="story-image reveal"><img src="1795328674616.jpg" alt="QuizEarn community celebration visual"></div>
+        <div class="story-image reveal"><img src="assets/play-app-banner.jpg" alt="QuizEarn app banner featuring its logo, trophy, and coins"></div>
         <div class="story-copy reveal">
           <div class="eyebrow">About QuizEarn</div>
           <h2>Learn, practice, and play.</h2>
