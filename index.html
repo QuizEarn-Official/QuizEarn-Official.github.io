@@ -281,6 +281,19 @@
     .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 5px rgba(29,169,107,.14); }
     .release-card h3 { margin: 28px 0 12px; font-size: 2rem; }
     .release-card p { margin: 0; color: #b7c8c3; }
+    .release-card-grid { display: grid; grid-template-columns: 1fr 132px; align-items: center; gap: 18px; }
+    .release-screenshot {
+      width: 132px;
+      justify-self: end;
+      overflow: hidden;
+      border: 5px solid rgba(255,255,255,.12);
+      border-radius: 18px;
+      background: var(--ink);
+      box-shadow: 0 14px 34px rgba(0,0,0,.22);
+    }
+    .release-screenshot img { width: 100%; aspect-ratio: 648 / 1378; object-fit: cover; object-position: top; }
+    .release-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .release-meta span { padding: 7px 10px; border: 1px solid rgba(255,255,255,.10); border-radius: 999px; background: rgba(255,255,255,.06); color: #d8e5e1; font-size: .78rem; font-weight: 800; }
 
     .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .step { position: relative; padding: 30px; border-top: 1px solid var(--line); }
@@ -358,6 +371,8 @@
       .actions .hero-social { width: 100%; justify-content: center; }
       .hero-proof { align-items: flex-start; text-align: left; }
       section { padding: 68px 0; }
+      .release-card-grid { grid-template-columns: 1fr 108px; }
+      .release-screenshot { width: 108px; }
       .feature-grid, .steps, .info-grid { grid-template-columns: 1fr; }
       .career-points { grid-template-columns: 1fr; }
       .screen-grid { grid-auto-columns: minmax(155px, 42vw); grid-auto-flow: column; grid-template-columns: none; overflow-x: auto; padding: 4px 2px 16px; scroll-snap-type: x mandatory; }
@@ -475,11 +490,11 @@
           <p>Explore QuizEarn app screens for quizzes, career preparation, rewards, and more.</p>
         </div>
         <div class="screen-grid">
-          <figure class="screen-card reveal"><img src="assets/quiz-modes-screen.jpg" alt="Bullet Quiz and Math Logic challenge screens" loading="lazy"><figcaption>Bullet &amp; Math quizzes</figcaption><p class="screen-description">Choose between fast trivia and Math Logic. The sample screens show 50 questions, short countdowns, coin values per question, and a one-strike rule.</p></figure>
+          <figure class="screen-card reveal"><img src="assets/home-screen.jpg" alt="QuizEarn home screen with quiz categories, events, and recent activity" loading="lazy"><figcaption>Home &amp; quiz categories</figcaption><p class="screen-description">Explore quiz categories, recent activity, streak bonuses, and weekly or mega-event challenges from the QuizEarn home screen.</p></figure>
           <figure class="screen-card reveal"><img src="assets/career-screen.jpg" alt="Career section with BCS, job preparation, academic admission, and mock viva" loading="lazy"><figcaption>Career preparation</figcaption><p class="screen-description">The Career area brings together BCS Special, job preparation, academic admission, community chat, and a mock viva practice option.</p></figure>
           <figure class="screen-card reveal"><img src="assets/bcs-prep-screen.jpg" alt="BCS preparation screen with a question bank, model test, and subjects" loading="lazy"><figcaption>BCS Special</figcaption><p class="screen-description">Open the previous-years question bank, take a timed full-length model test, or choose a subject for BCS preliminary preparation.</p></figure>
+          <figure class="screen-card reveal"><img src="assets/rewards-screen.jpg" alt="QuizEarn rewards screen showing mobile wallet vouchers" loading="lazy"><figcaption>Mobile &amp; wallet rewards</figcaption><p class="screen-description">Browse mobile-wallet and wallet-voucher options, then use the in-app redemption flow. Availability and redemption rules may change.</p></figure>
           <figure class="screen-card reveal"><img src="assets/bcs-subjects-screen.jpg" alt="Bangla-language BCS screen showing subject preparation and mark allocations" loading="lazy"><figcaption>BCS subjects &amp; marks</figcaption><p class="screen-description">Subject-wise prep covers Bangla, English, Bangladesh Affairs, science, computer and IT, math, geography, and ethics. The screenshot shows example allocations of 35 marks for Bangla, 35 for English, and 30 for Bangladesh Affairs; verify the current syllabus in-app.</p></figure>
-          <figure class="screen-card reveal"><img src="assets/rewards-screen.jpg" alt="Voucher rewards screen showing mobile and wallet vouchers" loading="lazy"><figcaption>Mobile &amp; wallet vouchers</figcaption><p class="screen-description">Browse mobile and wallet voucher options and use the in-app redemption flow. The pictured choices are examples, not a guarantee of current availability.</p></figure>
           <figure class="screen-card reveal"><img src="assets/reward-options-screen.jpg" alt="QuizEarn rewards screen with mobile wallet and PayPal voucher options" loading="lazy"><figcaption>Wallet &amp; PayPal rewards</figcaption><p class="screen-description">This screen includes bKash and Nagad wallet options from ৳300 to ৳1,000, plus PayPal vouchers for $5 and $10. Confirm eligibility and coin costs in the app.</p></figure>
           <figure class="screen-card reveal"><img src="assets/leaderboard-screen.jpg" alt="QuizEarn leaderboard with accuracy categories, player ranks, and coin balances" loading="lazy"><figcaption>Accuracy leaderboard</figcaption><p class="screen-description">Players are grouped into answer-accuracy tiers such as Champion, Grandmaster, and Master. The list shows ranks, accuracy, and coin balances; these rankings change over time.</p></figure>
         </div>
@@ -508,11 +523,19 @@
       <div class="container update-panel">
         <div class="heading reveal">
           <div class="eyebrow">Latest updates</div>
-          <h2>Always check the source.</h2>
-          <p>Release notes and app details are maintained on Google Play, so you always see information for your region and device.</p>
+          <h2>QuizEarn 1.12 is here.</h2>
+          <p>The latest app update is now available on Google Play. Open the official listing to see the release notes for your region and device.</p>
         </div>
         <article class="release-card reveal">
-          <div><div class="status">Official listing active</div><h3>What's new in QuizEarn?</h3><p>Google Play contains the current version and published release notes. We keep this website free from invented or outdated version claims.</p></div>
+          <div class="release-card-grid">
+            <div>
+              <div class="status">Version 1.12 · Released</div>
+              <h3>What's new</h3>
+              <p>Updated app experience with the latest Play Store release. Check the official listing for the complete version-specific release notes.</p>
+              <div class="release-meta"><span>Latest release</span><span>Google Play</span></div>
+            </div>
+            <figure class="release-screenshot"><img src="assets/home-screen.jpg" alt="QuizEarn version 1.12 home screen" loading="lazy"></figure>
+          </div>
           <div><a class="button light" href="https://play.google.com/store/apps/details?id=com.aistudio.quizearn.qzrp" target="_blank" rel="noopener noreferrer">Check Google Play <span aria-hidden="true">↗</span></a></div>
         </article>
       </div>
